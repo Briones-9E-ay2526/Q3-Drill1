@@ -1,0 +1,34 @@
+.container {
+    max-width: 70%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fffd8d;
+    border-radius: 8px;
+    border: 3px solid grey;
+    text-align: center;
+    padding: 10px;
+    align-items: center;
+    display: block;
+    flex-direction: center;
+}
+body {
+    background-image: url("Math Background 4k.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: #fffd8d;
+  color: black;
+  text-align: center;
+}
+
+.child{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
